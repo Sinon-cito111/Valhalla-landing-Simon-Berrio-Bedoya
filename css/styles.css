@@ -318,7 +318,7 @@ ul {
   margin-top: 1rem;
 }
 
-.nav-link {
+.menu-link {
   display: block;
   padding: 0.5rem 0;
   font-size: 0.875rem;
@@ -326,7 +326,7 @@ ul {
   transition: color 0.2s;
 }
 
-.nav-link:hover {
+.menu-link:hover {
   color: var(--color-accent);
 }
 
@@ -498,12 +498,12 @@ ul {
   margin-bottom: 0;
 }
 
-.carousel-indicators {
+.testimonials-indicators {
   display: flex;
   gap: 0.75rem;
 }
 
-.carousel-indicator {
+.testimonials-indicator {
   display: grid;
   place-items: center;
   width: 3rem;
@@ -515,15 +515,15 @@ ul {
   transition: background-color 0.2s, color 0.2s;
 }
 
-.carousel-indicator:hover {
+.testimonials-indicator:hover {
   color: var(--color-text);
 }
 
 /* Indicador activo: el del testimonio en :target, o el primero si no hay ninguno */
-.testimonials:not(:has(.testimonial-card:target)) .carousel-indicator:first-child,
-.testimonials:has(#testimonial-1:target) .carousel-indicator[href="#testimonial-1"],
-.testimonials:has(#testimonial-2:target) .carousel-indicator[href="#testimonial-2"],
-.testimonials:has(#testimonial-3:target) .carousel-indicator[href="#testimonial-3"] {
+.testimonials:not(:has(.testimonial-card:target)) .testimonials-indicator:first-child,
+.testimonials:has(#testimonial-1:target) .testimonials-indicator[href="#testimonial-1"],
+.testimonials:has(#testimonial-2:target) .testimonials-indicator[href="#testimonial-2"],
+.testimonials:has(#testimonial-3:target) .testimonials-indicator[href="#testimonial-3"] {
   background-color: var(--color-accent);
   color: var(--color-on-accent);
 }
