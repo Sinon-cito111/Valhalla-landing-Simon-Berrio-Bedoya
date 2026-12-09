@@ -373,6 +373,48 @@ ul {
 }
 
 /* ==========================================================================
+   7. Cómo funciona
+   ========================================================================== */
+.services {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.services-list {
+  display: grid;
+  gap: 1.75rem;
+}
+
+/* Ícono en la primera columna, título y texto en la segunda */
+.service-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1rem;
+  row-gap: 0.25rem;
+}
+
+.service-icon {
+  grid-row: span 2;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.service-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.service-text {
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+/* ==========================================================================
    11. Escritorio — breakpoint corporativo 913px
    ========================================================================== */
 @media (min-width: 913px) {
